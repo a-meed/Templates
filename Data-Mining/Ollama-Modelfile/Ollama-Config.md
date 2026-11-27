@@ -118,7 +118,7 @@ for t in [0.1, 0.5, 0.7, 1.0, 1.5, 2.0]:
 
 | Application                    | Suggested Temperature |
 | :----------------------------- | :-------------------: |
-| (Data Extraction)              |       0.0 - 0.2       |
+| Data Extraction              |       0.0 - 0.2       |
 | Data Analysis                  |       0.1 - 0.4       |
 | Programming                    |       0.1 - 0.5       |
 | Answering Scientific Questions |       0.2 - 0.5       |
